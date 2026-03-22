@@ -1,0 +1,100 @@
+<MiLayout>:
+    cols: 2
+    canvas.before:
+        Color:
+            rgb: 0,0,0
+        Rectangle:
+            pos: self.pos
+            size: self.size
+
+    TextInput:
+        id: caja_entrada
+        hint_text: 'Resistencia_Roca_Intacta'
+        multiline: False
+    TextInput:
+        id: caja_resultado
+        hint_text: 'Resultado'
+        readonly: True
+
+    TextInput:
+        id: caja_entrada1
+        hint_text: 'RQD'
+        multiline: False
+    TextInput:
+        id: caja_resultado1
+        hint_text: 'Resultado'
+        readonly: True
+    TextInput:
+        id: caja_entrada2
+        hint_text: 'Espaciado_Discontinuidad'
+        multiline: False
+    TextInput:
+        id: caja_resultado2
+        hint_text: 'Resultado'
+        readonly: True
+    TextInput:
+        id: caja_entrada3
+        hint_text: 'Agua_freatica'
+        multiline: False
+    TextInput:
+        id: caja_resultado3
+        hint_text: 'Resultado'
+        readonly: True
+
+    TextInput:
+        id: caja_entrada4
+        hint_text: 'longitud_de_la_discontinuidad'
+        multiline: False
+    TextInput:
+        id: caja_resultado4
+        hint_text: 'Resultado'
+        readonly: True
+    TextInput:
+        id: caja_entrada5
+        hint_text: 'Espacio'
+        multiline: False
+    TextInput:
+        id: caja_resultado5
+        hint_text: 'Resultado'
+        readonly: True
+    TextInput:
+        id: caja_entrada6
+        hint_text: 'Relleno_Grieta'
+        multiline: False
+    TextInput:
+        id: caja_resultado6
+        hint_text: 'Resultado'
+        readonly: True
+
+    TextInput:
+        id: caja_entrada7
+        hint_text: 'Rugosidad'
+        multiline: False
+    TextInput:
+        id: caja_resultado7
+        hint_text: 'Resultado'
+        readonly: True
+
+    TextInput:
+        id: caja_entrada8
+        hint_text: 'Intemperismo'
+        multiline: False
+    TextInput:
+        id: caja_resultado8
+        hint_text: 'Resultado'
+        readonly: True
+
+    ToggleButton:
+        text: 'Metodo 1'
+        group: 'metodo'
+        state: 'down'
+        on_press: root.selecionar_metodo(self)
+    
+    ToggleButton:
+        text: 'Metodo 2'
+        group: 'metodo'
+        on_press: root.selecionar_metodo(self)
+
+    Button:
+        text: 'Calcular'
+        on_press: root.calcular_todo() 
